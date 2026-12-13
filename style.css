@@ -946,3 +946,27 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden}
 .v5-call-toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}.v5-call-toolbar #v5-call-count{font-size:12px;color:var(--muted);margin-left:auto}
 .v5-call-roster{display:grid;gap:0}.v5-call-row{display:grid;grid-template-columns:minmax(150px,1fr) auto minmax(140px,1fr);align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.v5-call-row>div:first-child small{color:var(--muted);margin-right:6px}.v5-presence-options{display:flex;gap:12px;align-items:center}.modal .v5-presence-options label{display:flex;align-items:center;gap:5px;margin:0;white-space:nowrap;font-size:13px;font-weight:400}.v5-presence-options input{accent-color:#A0191E}.v5-call-row>.status{justify-self:start}.v5-call-row input[type=text],.v5-call-row input:not([type]){min-width:0}
 @media(max-width:700px){#sistid-content .v5-attendance-filters,.v5-call-context{grid-template-columns:1fr}.v5-call-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}.v5-call-row>input{grid-column:1/-1}.v5-presence-options{gap:8px}.v5-call-toolbar #v5-call-count{margin-left:0}}
+
+/* Mobile: o cabeçalho de conteúdo empilha título e ação sem reservar altura fixa. */
+@media (max-width:800px){
+  #sistid-content .welcome-row{
+    flex-direction:column;
+    flex-wrap:nowrap;
+    justify-content:flex-start;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:20px;
+  }
+  #sistid-content .welcome-row>div:first-child{
+    flex:0 0 auto;
+    width:100%;
+    min-height:0;
+  }
+  #sistid-content .welcome-row>.primary-button{
+    flex:0 0 auto;
+    align-self:flex-start;
+    width:auto;
+    max-width:100%;
+    white-space:normal;
+  }
+}
